@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-11-28T09:51:06.873Z",
+  "generated_at": "2026-11-29T09:54:17.700Z",
   "sources": {
     "hn": 7,
-    "remoteok": 12,
-    "inc42": 2
+    "remoteok": 10,
+    "inc42": 3
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
+      "company": "",
+      "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+      "snippet": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart s headquarters in Bentonville in Arkansas for what should have been",
+      "posted_at": "Sun, 29 Nov 2026 05:30:38 +0000"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Logistics Analyst",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-11-28T02:20:38+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-11-28T02:00:47+00:00"
+    },
     {
       "source": "INC42",
       "title": "Rapido’s Ownly To Charge Customers For Deliveries Soon",
@@ -85,38 +109,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
       "snippet": "All Together, Extraordinary adunaglobal.com Aduna is the Connector of networks, bringing together leading telecom operators and technology partners to simplify global access to Network APIs. Through a single, unified platform, we enable businesses and developers to build more sec",
       "posted_at": "2026-11-26T06:40:33+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Account Executive",
-      "company": "IDMWORKS",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145",
-      "snippet": "IDMWORKS is an award-winning identity and access management (IAM) solutions firm that has been serving a wide range of sectors since its inception in 2004. As a firm thatâs purely focused on IAM, IDMWORKS offers a comprehensive range of services designed to enable enterprises t",
-      "posted_at": "2026-11-25T14:00:56+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Data",
-      "url": "https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140",
-      "snippet": "About Welo Global Â Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of overÂ 500,000Â linguists and domain experts, wit",
-      "posted_at": "2026-11-25T13:00:35+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Account Executive I - 1096 (Remote)",
-      "company": "Lightcast",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-i-1096-remote-lightcast-1138132",
-      "snippet": "Â Â Â Important information before applying: Location: This position is remote; however, Lightcast can only employ individuals who live and work in states where the company is authorized to operate. At this time, we cannot employ individuals residing or working in the following s",
-      "posted_at": "2026-11-25T11:40:44+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Enterprise  Account Executive - (Illinois, Wisconsin, Indiana and Michigan)",
-      "company": "Sonatype",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-illinois-wisconsin-indiana-and-michigan-sonatype-1138131",
-      "snippet": "Sonatype is the software supply chain security company. We provide the worldâs best end-to-end software supply chain security solution, combining the only proactive protection against malicious open source, the only enterprise grade SBOM management and the leading open source d",
-      "posted_at": "2026-11-25T11:40:27+00:00"
     },
     {
       "source": "HN",
