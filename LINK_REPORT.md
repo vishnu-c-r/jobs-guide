@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Sun, 29 Nov 2026 14:49:21 GMT
+**Last run:** Mon, 30 Nov 2026 17:54:47 GMT
 **Total checked:** 233
-**OK:** 192  ·  **Broken:** 10  ·  **Blocked (likely alive):** 23  ·  **Watch:** 8
+**OK:** 192  ·  **Broken:** 11  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -16,6 +16,7 @@
 | 404 | Mamaearth | <https://mamaearth.in/careers> | gone |
 | 404 | McCann India | <https://www.mccann.com/careers/> | gone |
 | NETERR | Nexus Venture Partners | <https://jobs.nexusvp.com/> | CERT_HAS_EXPIRED |
+| NETERR | FSID @ IISc | <https://fsid-iisc.in/careers/> | DEPTH_ZERO_SELF_SIGNED_CERT |
 | NETERR | Workbench Projects | <https://workbenchprojects.com/> | ECONNREFUSED |
 | NETERR | Nous Infosystems | <https://www.nousinfosystems.com/careers/job-openings> | CERT_HAS_EXPIRED |
 
@@ -56,7 +57,6 @@
 | NETERR | Analog Devices | <https://www.analog.com/en/about-adi/careers.html> | timeout |
 | NETERR | Cloudphysician | <https://www.cloudphysician.net/careers/> | timeout |
 | NETERR | Maker Village (Kalamassery) | <https://makervillage.in/> | timeout |
-| NETERR | TiE Bangalore | <https://bangalore.tie.org/> | timeout |
 | NETERR | Maker Village events (Kochi) | <https://makervillage.in/events.php> | timeout |
 | NETERR | McKinsey Knowledge Centre | <https://www.mckinsey.com/careers/search-jobs> | timeout |
 | 500 | NXP Semiconductors | <https://nxp.wd3.myworkdayjobs.com/careers> | https://nxp.wd3.myworkdayjobs.com/careers |
