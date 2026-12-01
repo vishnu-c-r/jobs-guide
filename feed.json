@@ -1,34 +1,42 @@
 {
-  "generated_at": "2026-11-30T11:09:19.721Z",
+  "generated_at": "2026-12-01T18:44:10.414Z",
   "sources": {
-    "hn": 7,
-    "remoteok": 10,
-    "inc42": 4
+    "hn": 2,
+    "remoteok": 11,
+    "inc42": 1
   },
   "items": [
     {
-      "source": "INC42",
-      "title": "Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr",
-      "company": "",
-      "url": "https://inc42.com/buzz/marico-buys-additional-20-stake-in-cosmix-wellness-for-%e2%82%b9114-cr/",
-      "snippet": "FMCG major Marico has acquired an additional 20% stake in Bengaluru-based wellness startup Cosmix Wellness for ₹113.65 Cr ($12.2 Mn),",
-      "posted_at": "Mon, 30 Nov 2026 08:15:42 +0000"
+      "source": "HN",
+      "title": "Hi! Do you hire from India? (UTC +05:30). I just applied for the summer intern role on your carrer page but i forgot to mention about that i",
+      "company": "Hi! Do you hire from India? (UTC +05:30). I just applied for the summer intern r",
+      "url": "https://news.ycombinator.com/item?id=50718966",
+      "snippet": "Hi! Do you hire from India? (UTC +05:30). I just applied for the summer intern role on your carrer page but i forgot to mention about that i reached there from the HN posting.",
+      "posted_at": "2026-12-01T18:30:24.000Z"
+    },
+    {
+      "source": "HN",
+      "title": "Location: Jaipur, India Remote: Yes (Global Remote &#x2F; Independent Contractor &#x2F; W-8BEN) Willing to relocate: No (Remote only) Techno",
+      "company": "Location: Jaipur, India Remote: Yes (Global Remote &#x2F; Independent Contractor",
+      "url": "https://news.ycombinator.com/item?id=50716744",
+      "snippet": "Location: Jaipur, India Remote: Yes (Global Remote &#x2F; Independent Contractor &#x2F; W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8&#x2F;11&#x2F;17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform,",
+      "posted_at": "2026-12-01T16:08:40.000Z"
     },
     {
       "source": "INC42",
-      "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
       "company": "",
-      "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
-      "snippet": "Bengaluru-based spacetech startup Astrobase Space Technologies has raised $75 Mn (about ₹700 Cr) in a Series A funding round led",
-      "posted_at": "Mon, 30 Nov 2026 04:13:48 +0000"
+      "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+      "snippet": "Bengaluru-based AI startup Soket AI has closed a $27 Mn (about ₹249 Cr) seed funding round, including government support under",
+      "posted_at": "Tue, 01 Dec 2026 08:57:49 +0000"
     },
     {
-      "source": "INC42",
-      "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-      "company": "",
-      "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
-      "snippet": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart s headquarters in Bentonville in Arkansas for what should have been",
-      "posted_at": "Sun, 29 Nov 2026 05:30:38 +0000"
+      "source": "REMOTEOK",
+      "title": "Vice President, Technology and Product (Remote)",
+      "company": "M3USA",
+      "url": "https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359",
+      "snippet": "Company Description About M3: Â A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its",
+      "posted_at": "2026-11-30T03:40:43+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -45,14 +53,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
       "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
       "posted_at": "2026-11-28T02:00:47+00:00"
-    },
-    {
-      "source": "INC42",
-      "title": "Rapido’s Ownly To Charge Customers For Deliveries Soon",
-      "company": "",
-      "url": "https://inc42.com/buzz/rapidos-ownly-to-charge-customers-for-deliveries-soon/",
-      "snippet": "Rapido’s food delivery platform Ownly is set to introduce distance-based delivery charges for customers in Bengaluru from November 30, marking",
-      "posted_at": "Fri, 27 Nov 2026 15:26:19 +0000"
     },
     {
       "source": "REMOTEOK",
@@ -117,62 +117,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
       "snippet": "All Together, Extraordinary adunaglobal.com Aduna is the Connector of networks, bringing together leading telecom operators and technology partners to simplify global access to Network APIs. Through a single, unified platform, we enable businesses and developers to build more sec",
       "posted_at": "2026-11-26T06:40:33+00:00"
-    },
-    {
-      "source": "HN",
-      "title": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes – remote only. Happy to shift my hours for solid overlap with",
-      "company": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes –",
-      "url": "https://news.ycombinator.com/item?id=50479091",
-      "snippet": "Location: India (currently travelling within India; IST, UTC+5:30) Remote: Yes – remote only. Happy to shift my hours for solid overlap with US or EU teams. Willing to relocate: No Technologies: React, TypeScript, Python, Kotlin&#x2F;Spring Boot, GraphQL, FastAPI, Snowflake, C++;",
-      "posted_at": "2026-11-13T06:17:26.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "Location: Bangalore, India (IST &#x2F; UTC+5:30) Remote: Yes (Worldwide) Willing to relocate: Yes (Worldwide, visa sponsorship required) Tec",
-      "company": "Location: Bangalore, India (IST &#x2F; UTC+5:30) Remote: Yes (Worldwide) Willing",
-      "url": "https://news.ycombinator.com/item?id=50430411",
-      "snippet": "Location: Bangalore, India (IST &#x2F; UTC+5:30) Remote: Yes (Worldwide) Willing to relocate: Yes (Worldwide, visa sponsorship required) Technologies: TypeScript, Node.js, Go, Python, React, PostgreSQL, MongoDB, Redis, RabbitMQ, BullMQ, AWS, Docker, WebSockets, WebRTC, GraphQL, O",
-      "posted_at": "2026-11-09T19:24:45.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "I know as someone in the US $30 sounds ridiculous but if you ve ever had offshore colleagues in India or Ukraine, they were probably paid a ",
-      "company": "I know as someone in the US $30 sounds ridiculous but if you ve ever had offshor",
-      "url": "https://news.ycombinator.com/item?id=50409976",
-      "snippet": "I know as someone in the US $30 sounds ridiculous but if you ve ever had offshore colleagues in India or Ukraine, they were probably paid a lot less than that",
-      "posted_at": "2026-11-08T02:35:12.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "Oscilar.com | Sr&#x2F;Staff Software Engineers, Data Scientist, FDE, PM| REMOTE (US&#x2F;Canada&#x2F;Brazil&#x2F;Poland&#x2F;UK&#x2F;India) ",
-      "company": "Oscilar.com",
-      "url": "https://news.ycombinator.com/item?id=50369581",
-      "snippet": "Oscilar.com | Sr&#x2F;Staff Software Engineers, Data Scientist, FDE, PM| REMOTE (US&#x2F;Canada&#x2F;Brazil&#x2F;Poland&#x2F;UK&#x2F;India) Full-time AI Risk Decisioning™ platform that helps organizations manage onboarding, fraud, credit, and compliance risks Open roles: - Sr.&#x",
-      "posted_at": "2026-11-04T18:28:02.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "DigitalTolk is hiring for remote positions across Pakistan, India and Philippines. Right now, we are looking for Senior Software Engineering",
-      "company": "DigitalTolk is hiring for remote positions across Pakistan, India and Philippine",
-      "url": "https://news.ycombinator.com/item?id=50349601",
-      "snippet": "DigitalTolk is hiring for remote positions across Pakistan, India and Philippines. Right now, we are looking for Senior Software Engineering Manager. Full Job description and to apply at https:&#x2F;&#x2F;talent.digitaltolk.com&#x2F;candidate&#x2F;jobs&#x2F;senior-softwar...",
-      "posted_at": "2026-11-03T08:49:16.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "India",
-      "company": "India",
-      "url": "https://news.ycombinator.com/item?id=50348693",
-      "snippet": "India",
-      "posted_at": "2026-11-03T06:17:31.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "Tech Mahindra’s Cloud Advisory division is hiring engineers (4+YoE) and cloud solution architects (8+YoE) to help enterprises modernize and ",
-      "company": "Tech Mahindra’s Cloud Advisory division is hiring engineers (4+YoE) and cloud so",
-      "url": "https://news.ycombinator.com/item?id=50348055",
-      "snippet": "Tech Mahindra’s Cloud Advisory division is hiring engineers (4+YoE) and cloud solution architects (8+YoE) to help enterprises modernize and operate at scale on AWS, Azure, and GCP. We value folks with a strong software development background who have grown into cloud and platform",
-      "posted_at": "2026-11-03T04:26:01.000Z"
     }
   ]
 }
