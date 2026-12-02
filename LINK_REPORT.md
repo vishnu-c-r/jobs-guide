@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Mon, 30 Nov 2026 17:54:47 GMT
+**Last run:** Wed, 02 Dec 2026 00:47:49 GMT
 **Total checked:** 233
-**OK:** 192  ·  **Broken:** 11  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
+**OK:** 193  ·  **Broken:** 10  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -16,7 +16,6 @@
 | 404 | Mamaearth | <https://mamaearth.in/careers> | gone |
 | 404 | McCann India | <https://www.mccann.com/careers/> | gone |
 | NETERR | Nexus Venture Partners | <https://jobs.nexusvp.com/> | CERT_HAS_EXPIRED |
-| NETERR | FSID @ IISc | <https://fsid-iisc.in/careers/> | DEPTH_ZERO_SELF_SIGNED_CERT |
 | NETERR | Workbench Projects | <https://workbenchprojects.com/> | ECONNREFUSED |
 | NETERR | Nous Infosystems | <https://www.nousinfosystems.com/careers/job-openings> | CERT_HAS_EXPIRED |
 
