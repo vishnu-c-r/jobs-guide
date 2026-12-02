@@ -1,11 +1,43 @@
 {
-  "generated_at": "2026-12-01T18:44:10.414Z",
+  "generated_at": "2026-12-02T23:55:57.223Z",
   "sources": {
-    "hn": 2,
-    "remoteok": 11,
+    "hn": 4,
+    "remoteok": 10,
     "inc42": 1
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru",
+      "company": "",
+      "url": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/",
+      "snippet": "EV startup Baaz has raised $5 Mn (about ₹45 Cr) in the first close of its Series B funding round",
+      "posted_at": "Wed, 02 Dec 2026 07:03:24 +0000"
+    },
+    {
+      "source": "HN",
+      "title": "Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-time | ₹12–22 LPA MICROCOM Group (Montreal, founded 1992; IT in",
+      "company": "Microcom",
+      "url": "https://news.ycombinator.com/item?id=50723810",
+      "snippet": "Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-time | ₹12–22 LPA MICROCOM Group (Montreal, founded 1992; IT infrastructure, cybersecurity, business applications) is building an AI-driven management system for SMEs. A beta is in production: AI agents",
+      "posted_at": "2026-12-02T01:25:53.000Z"
+    },
+    {
+      "source": "HN",
+      "title": "InterviewSparrow | Staff Software Engineer (MERN + LangChain) | REMOTE (India) | Full-time | ₹45-65 LPA We built an AI that runs the first r",
+      "company": "InterviewSparrow",
+      "url": "https://news.ycombinator.com/item?id=50719210",
+      "snippet": "InterviewSparrow | Staff Software Engineer (MERN + LangChain) | REMOTE (India) | Full-time | ₹45-65 LPA We built an AI that runs the first round of a job interview out loud: it asks, listens, follows up on what the candidate said, and quotes the evidence behind every score. It s",
+      "posted_at": "2026-12-01T18:47:32.000Z"
+    },
+    {
+      "source": "HN",
+      "title": "Hi! regarding the Winter Jan-March 2027 interns, can I do a remote internship here from India? (UTC + 05:30)",
+      "company": "Hi! regarding the Winter Jan-March 2027 interns, can I do a remote internship he",
+      "url": "https://news.ycombinator.com/item?id=50719162",
+      "snippet": "Hi! regarding the Winter Jan-March 2027 interns, can I do a remote internship here from India? (UTC + 05:30)",
+      "posted_at": "2026-12-01T18:44:21.000Z"
+    },
     {
       "source": "HN",
       "title": "Hi! Do you hire from India? (UTC +05:30). I just applied for the summer intern role on your carrer page but i forgot to mention about that i",
@@ -15,20 +47,12 @@
       "posted_at": "2026-12-01T18:30:24.000Z"
     },
     {
-      "source": "HN",
-      "title": "Location: Jaipur, India Remote: Yes (Global Remote &#x2F; Independent Contractor &#x2F; W-8BEN) Willing to relocate: No (Remote only) Techno",
-      "company": "Location: Jaipur, India Remote: Yes (Global Remote &#x2F; Independent Contractor",
-      "url": "https://news.ycombinator.com/item?id=50716744",
-      "snippet": "Location: Jaipur, India Remote: Yes (Global Remote &#x2F; Independent Contractor &#x2F; W-8BEN) Willing to relocate: No (Remote only) Technologies: Java (8&#x2F;11&#x2F;17), Python, AWS (EKS, ECS, S3, SQS), Apache Kafka (CDC), PostgreSQL (pgvector), Docker, Kubernetes, Terraform,",
-      "posted_at": "2026-12-01T16:08:40.000Z"
-    },
-    {
-      "source": "INC42",
-      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
-      "company": "",
-      "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
-      "snippet": "Bengaluru-based AI startup Soket AI has closed a $27 Mn (about ₹249 Cr) seed funding round, including government support under",
-      "posted_at": "Tue, 01 Dec 2026 08:57:49 +0000"
+      "source": "REMOTEOK",
+      "title": "Senior Accountant (R14389)",
+      "company": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
+      "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "posted_at": "2026-11-30T19:40:44+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -101,22 +125,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190",
       "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
       "posted_at": "2026-11-26T13:20:14+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Customer Service Representative",
-      "company": "Vultr",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186",
-      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
-      "posted_at": "2026-11-26T12:00:16+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Developer Advocate - Network APIs",
-      "company": "aduna",
-      "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
-      "snippet": "All Together, Extraordinary adunaglobal.com Aduna is the Connector of networks, bringing together leading telecom operators and technology partners to simplify global access to Network APIs. Through a single, unified platform, we enable businesses and developers to build more sec",
-      "posted_at": "2026-11-26T06:40:33+00:00"
     }
   ]
 }
