@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Wed, 02 Dec 2026 00:47:49 GMT
+**Last run:** Thu, 03 Dec 2026 05:58:03 GMT
 **Total checked:** 233
-**OK:** 193  ·  **Broken:** 10  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
+**OK:** 192  ·  **Broken:** 11  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -17,6 +17,7 @@
 | 404 | McCann India | <https://www.mccann.com/careers/> | gone |
 | NETERR | Nexus Venture Partners | <https://jobs.nexusvp.com/> | CERT_HAS_EXPIRED |
 | NETERR | Workbench Projects | <https://workbenchprojects.com/> | ECONNREFUSED |
+| NETERR | Toboids Automata | <https://www.toboids.com/> | CERT_HAS_EXPIRED |
 | NETERR | Nous Infosystems | <https://www.nousinfosystems.com/careers/job-openings> | CERT_HAS_EXPIRED |
 
 ## ⊘ Blocked by WAF / bot-protection
