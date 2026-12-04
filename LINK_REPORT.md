@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Thu, 03 Dec 2026 05:58:03 GMT
+**Last run:** Fri, 04 Dec 2026 06:38:13 GMT
 **Total checked:** 233
-**OK:** 192  ·  **Broken:** 11  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
+**OK:** 191  ·  **Broken:** 11  ·  **Blocked (likely alive):** 24  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -27,6 +27,7 @@
 | Status | Name | URL |
 |---|---|---|
 | 403 | Startup.jobs — Bengaluru | <https://startup.jobs/locations/bengaluru> |
+| 429 | LinkedIn Jobs — Bangalore | <https://www.linkedin.com/jobs/search/?location=Bengaluru> |
 | 403 | Instahyre | <https://www.instahyre.com/> |
 | 403 | Tessolve | <https://www.tessolve.com/careers/> |
 | 403 | Tonbo Imaging | <https://tonboimaging.com/defense/careers/> |
