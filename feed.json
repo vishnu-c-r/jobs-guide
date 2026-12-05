@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-04T02:53:13.914Z",
+  "generated_at": "2026-12-05T10:16:19.485Z",
   "sources": {
-    "hn": 7,
-    "remoteok": 4,
+    "hn": 11,
+    "remoteok": 3,
     "inc42": 0
   },
   "items": [
+    {
+      "source": "HN",
+      "title": "Posted this job on the Functional Programming India Zulip! ( https:&#x2F;&#x2F;zulip.functionalprogramming.in )",
+      "company": "Posted this job on the Functional Programming India Zulip! ( https:&#x2F;&#x2F;z",
+      "url": "https://news.ycombinator.com/item?id=50770656",
+      "snippet": "Posted this job on the Functional Programming India Zulip! ( https:&#x2F;&#x2F;zulip.functionalprogramming.in )",
+      "posted_at": "2026-12-05T05:38:58.000Z"
+    },
+    {
+      "source": "HN",
+      "title": "DocsDocs Technologies | Software Engineer (AI &#x2F; Automation) | REMOTE (US or India) | Full-time | US: $20&#x2F;hr + equity; India: USD 1",
+      "company": "DocsDocs Technologies",
+      "url": "https://news.ycombinator.com/item?id=50769237",
+      "snippet": "DocsDocs Technologies | Software Engineer (AI &#x2F; Automation) | REMOTE (US or India) | Full-time | US: $20&#x2F;hr + equity; India: USD 1,500&#x2F;month | https:&#x2F;&#x2F;docs-docs.com We build software that does US dental insurance work: eligibility checks, claims and payme",
+      "posted_at": "2026-12-05T01:36:54.000Z"
+    },
+    {
+      "source": "HN",
+      "title": "Oscilar.com | VPE, Manager - AI Agents,Sr&#x2F;Staff Software Engineers, Data Scientist, FDE, PM| REMOTE (US&#x2F;Canada&#x2F;Brazil&#x2F;Po",
+      "company": "Oscilar.com",
+      "url": "https://news.ycombinator.com/item?id=50763415",
+      "snippet": "Oscilar.com | VPE, Manager - AI Agents,Sr&#x2F;Staff Software Engineers, Data Scientist, FDE, PM| REMOTE (US&#x2F;Canada&#x2F;Brazil&#x2F;Poland&#x2F;UK&#x2F;India) Full-time AI Risk Decisioning™ platform that helps organizations manage onboarding, fraud, credit, and compliance r",
+      "posted_at": "2026-12-04T16:54:16.000Z"
+    },
+    {
+      "source": "HN",
+      "title": "Hi paulfitz this is Vyshnavi from India recent graduate very interested to start my career in a reputed company so I am very interested in t",
+      "company": "Hi paulfitz this is Vyshnavi from India recent graduate very interested to start",
+      "url": "https://news.ycombinator.com/item?id=50757925",
+      "snippet": "Hi paulfitz this is Vyshnavi from India recent graduate very interested to start my career in a reputed company so I am very interested in this position also completed the assessment farme-order puzzle. Hoping to hear a positive news from you. Even the skill set matches my skills",
+      "posted_at": "2026-12-04T08:17:10.000Z"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Software Engineer, Developer Relations",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-12-04T08:00:06+00:00"
+    },
     {
       "source": "HN",
       "title": "FAVSTAR TECH | Full Stack, FDE, ML Eng, ML Researcher, DevOps | Trainee - FDE | REMOTE (India&#x2F;Japan) Fluency in Japanese or Sanskrit is",
@@ -77,22 +117,6 @@
       "url": "https://news.ycombinator.com/item?id=50718966",
       "snippet": "Hi! Do you hire from India? (UTC +05:30). I just applied for the summer intern role on your carrer page but i forgot to mention about that i reached there from the HN posting.",
       "posted_at": "2026-12-01T18:30:24.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Senior Accountant (R14389)",
-      "company": "Oportun",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-r14389-oportun-1138369",
-      "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
-      "posted_at": "2026-11-30T19:40:44+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Vice President, Technology and Product (Remote)",
-      "company": "M3USA",
-      "url": "https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359",
-      "snippet": "Company Description About M3: Â A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its",
-      "posted_at": "2026-11-30T03:40:43+00:00"
     }
   ]
 }
