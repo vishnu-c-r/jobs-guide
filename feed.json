@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-05T10:16:19.485Z",
+  "generated_at": "2026-12-06T09:57:03.067Z",
   "sources": {
     "hn": 11,
-    "remoteok": 3,
-    "inc42": 0
+    "remoteok": 5,
+    "inc42": 1
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Passing The Baton: Top Founder And CEO Exits In 2026",
+      "company": "",
+      "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026/",
+      "snippet": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns",
+      "posted_at": "Sun, 06 Dec 2026 02:30:06 +0000"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Recruiter - India",
+      "company": "Oscilar",
+      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-india-oscilar-1138603",
+      "snippet": "Shape the future of trust in the age of AI About Oscilar At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage fraud, credit, and compliance risk using the power of AI. We're bringing",
+      "posted_at": "2026-12-05T07:00:06+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Senior Commercial Counsel",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-05T06:00:06+00:00"
+    },
     {
       "source": "HN",
       "title": "Posted this job on the Functional Programming India Zulip! ( https:&#x2F;&#x2F;zulip.functionalprogramming.in )",
