@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Sat, 05 Dec 2026 14:57:49 GMT
+**Last run:** Sun, 06 Dec 2026 14:56:53 GMT
 **Total checked:** 233
-**OK:** 191  ·  **Broken:** 10  ·  **Blocked (likely alive):** 24  ·  **Watch:** 8
+**OK:** 191  ·  **Broken:** 10  ·  **Blocked (likely alive):** 25  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -27,6 +27,7 @@
 |---|---|---|
 | 403 | Startup.jobs — Bengaluru | <https://startup.jobs/locations/bengaluru> |
 | 403 | Instahyre | <https://www.instahyre.com/> |
+| 403 | Tessolve | <https://www.tessolve.com/careers/> |
 | 403 | Tonbo Imaging | <https://tonboimaging.com/defense/careers/> |
 | 403 | Microchip Technology | <https://www.microchip.com/en-us/about/careers> |
 | 403 | Cadence Design Systems | <https://www.cadence.com/en_US/home/company/careers.html> |
@@ -34,7 +35,6 @@
 | 403 | Ather Energy | <https://www.atherenergy.com/careers> |
 | 403 | C-CAMP @ NCBS | <https://www.ccamp.res.in/careers> |
 | 429 | Dentsu Creative (Webchutney) | <https://dentsucreative.com/careers> |
-| 429 | Qoruz | <https://www.linkedin.com/jobs/search/?keywords=Qoruz&location=Bengaluru%2C%20Karnataka%2C%20India> |
 | 403 | Wakefit | <https://wakefit.co/careers> |
 | 429 | Behance Jobs | <https://www.behance.net/joblist> |
 | 403 | null Bangalore | <https://null.community/chapters/4-bangalore> |
@@ -46,6 +46,7 @@
 | 403 | Indeed — Kochi DA | <https://in.indeed.com/q-data-analyst-l-kochi,-kerala-jobs.html> |
 | 403 | Indeed — Kochi BA | <https://in.indeed.com/q-business-analyst-l-kochi,-kerala-jobs.html> |
 | 403 | Indeed — Kerala Robotics | <https://in.indeed.com/q-robotics-l-kerala-jobs.html> |
+| 429 | LinkedIn Jobs — Kochi | <https://www.linkedin.com/jobs/search/?location=Kochi> |
 | 403 | TechSparks (YourStory) | <https://yourstory.com/techsparks> |
 | 403 | Smart India Hackathon | <https://www.sih.gov.in/> |
 | 403 | Bain Capability Center | <https://www.bain.com/careers/> |
@@ -56,7 +57,6 @@
 |---|---|---|---|
 | NETERR | Analog Devices | <https://www.analog.com/en/about-adi/careers.html> | timeout |
 | NETERR | Cloudphysician | <https://www.cloudphysician.net/careers/> | timeout |
-| NETERR | Ticket Design | <https://ticketdesign.com/> | timeout |
 | NETERR | Maker Village (Kalamassery) | <https://makervillage.in/> | timeout |
 | NETERR | Maker Village events (Kochi) | <https://makervillage.in/events.php> | timeout |
 | NETERR | McKinsey Knowledge Centre | <https://www.mckinsey.com/careers/search-jobs> | timeout |
