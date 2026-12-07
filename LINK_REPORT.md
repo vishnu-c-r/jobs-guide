@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Sun, 06 Dec 2026 14:56:53 GMT
+**Last run:** Mon, 07 Dec 2026 17:58:55 GMT
 **Total checked:** 233
-**OK:** 191  ·  **Broken:** 10  ·  **Blocked (likely alive):** 25  ·  **Watch:** 7
+**OK:** 193  ·  **Broken:** 9  ·  **Blocked (likely alive):** 24  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -12,11 +12,10 @@
 | 404 | Kaynes Technology | <https://www.kaynestechnology.co.in/careers/> | gone |
 | 404 | Tech Mahindra | <https://careers.techmahindra.com/> | gone |
 | 404 | Obvious | <https://obvious.in/> | gone |
-| 404 | Aumbre | <https://aumbre.com/> | gone |
 | 404 | Mamaearth | <https://mamaearth.in/careers> | gone |
 | 404 | McCann India | <https://www.mccann.com/careers/> | gone |
+| 404 | Infopark Jobs | <https://infopark.in/companies/job-search> | gone |
 | NETERR | Nexus Venture Partners | <https://jobs.nexusvp.com/> | CERT_HAS_EXPIRED |
-| NETERR | Toboids Automata | <https://www.toboids.com/> | CERT_HAS_EXPIRED |
 | NETERR | Nous Infosystems | <https://www.nousinfosystems.com/careers/job-openings> | CERT_HAS_EXPIRED |
 
 ## ⊘ Blocked by WAF / bot-protection
@@ -46,7 +45,6 @@
 | 403 | Indeed — Kochi DA | <https://in.indeed.com/q-data-analyst-l-kochi,-kerala-jobs.html> |
 | 403 | Indeed — Kochi BA | <https://in.indeed.com/q-business-analyst-l-kochi,-kerala-jobs.html> |
 | 403 | Indeed — Kerala Robotics | <https://in.indeed.com/q-robotics-l-kerala-jobs.html> |
-| 429 | LinkedIn Jobs — Kochi | <https://www.linkedin.com/jobs/search/?location=Kochi> |
 | 403 | TechSparks (YourStory) | <https://yourstory.com/techsparks> |
 | 403 | Smart India Hackathon | <https://www.sih.gov.in/> |
 | 403 | Bain Capability Center | <https://www.bain.com/careers/> |
