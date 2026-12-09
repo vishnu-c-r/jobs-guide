@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-08T12:52:24.236Z",
+  "generated_at": "2026-12-09T14:20:08.473Z",
   "sources": {
-    "hn": 13,
+    "hn": 14,
     "remoteok": 8,
-    "inc42": 0
+    "inc42": 1
   },
   "items": [
+    {
+      "source": "HN",
+      "title": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY",
+      "company": "TalentGro Global",
+      "url": "https://news.ycombinator.com/item?id=50818380",
+      "snippet": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are",
+      "posted_at": "2026-12-09T04:24:25.000Z"
+    },
+    {
+      "source": "INC42",
+      "title": "Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry",
+      "company": "",
+      "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
+      "snippet": "US manufacturing marketplace Xometry has acquired Bengaluru-based CBCatalyst, a startup that uses AI to match buyers with manufacturers capable of",
+      "posted_at": "Tue, 08 Dec 2026 15:22:49 +0000"
+    },
     {
       "source": "HN",
       "title": "Mercurius Advisory Services (Maspartner) | Accounting Executive, Sr. Accounting Executive, Asst. Manager (Accounting), Content Writer, Graph",
@@ -13,6 +29,22 @@
       "url": "https://news.ycombinator.com/item?id=50807236",
       "snippet": "Mercurius Advisory Services (Maspartner) | Accounting Executive, Sr. Accounting Executive, Asst. Manager (Accounting), Content Writer, Graphic Designer | New Delhi, India | ONSITE | Full-time We re an outsourced accounting and tax firm serving US small businesses, startups and CP",
       "posted_at": "2026-12-08T12:15:10.000Z"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Labor Compliance Specialist - Construction",
+      "company": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
+      "snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's truste",
+      "posted_at": "2026-12-08T06:20:07+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Partner Account Executive SMB North America Region India",
+      "company": "JumpCloud",
+      "url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
+      "snippet": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provi",
+      "posted_at": "2026-12-08T00:00:10+00:00"
     },
     {
       "source": "HN",
@@ -37,14 +69,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
       "snippet": "CFRA is looking for a Data Scientist to join our equity research technology team in India. This role sits at the intersection of quantitative finance and data science, applying statistical modeling, machine learning, and financial domain expertise to build tools that power CFRA's",
       "posted_at": "2026-12-06T14:40:06+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Billing Specialist",
-      "company": "Meltzer Hellrung LLC",
-      "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
-      "snippet": "About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology,",
-      "posted_at": "2026-12-06T11:40:06+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -77,14 +101,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
       "snippet": "Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performan",
       "posted_at": "2026-12-05T13:00:04+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Senior Commercial Counsel",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-commercial-counsel-sentilink-1138600",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-05T06:00:06+00:00"
     },
     {
       "source": "HN",
