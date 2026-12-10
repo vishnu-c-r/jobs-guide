@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-09T14:20:08.473Z",
+  "generated_at": "2026-12-10T16:25:39.294Z",
   "sources": {
-    "hn": 14,
-    "remoteok": 8,
-    "inc42": 1
+    "hn": 15,
+    "remoteok": 6,
+    "inc42": 0
   },
   "items": [
+    {
+      "source": "HN",
+      "title": "Location: New Delhi, India Remote: Yes (US&#x2F;UK&#x2F;EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architect",
+      "company": "Location: New Delhi, India Remote: Yes (US&#x2F;UK&#x2F;EU overlap) Willing to r",
+      "url": "https://news.ycombinator.com/item?id=50833268",
+      "snippet": "Location: New Delhi, India Remote: Yes (US&#x2F;UK&#x2F;EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift&#x2F;Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite&#x2F;Drizzle), EAS&#x2F;Fastlane",
+      "posted_at": "2026-12-10T03:51:07.000Z"
+    },
     {
       "source": "HN",
       "title": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY",
@@ -15,12 +23,20 @@
       "posted_at": "2026-12-09T04:24:25.000Z"
     },
     {
-      "source": "INC42",
-      "title": "Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry",
-      "company": "",
-      "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
-      "snippet": "US manufacturing marketplace Xometry has acquired Bengaluru-based CBCatalyst, a startup that uses AI to match buyers with manufacturers capable of",
-      "posted_at": "Tue, 08 Dec 2026 15:22:49 +0000"
+      "source": "REMOTEOK",
+      "title": "FX Artist",
+      "company": "Pitch Black Creative",
+      "url": "https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773",
+      "snippet": "Company Description We donât just build worlds. We build the teams that build better worlds. From Montreal to Mumbai, London to Los Angeles,Â we unite diverse talent and experienceÂ across 10 global studios, delivering stronger, simpler, smarter VFX for episodic television and",
+      "posted_at": "2026-12-08T16:00:22+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Content Operations - Audiobooks",
+      "company": "ElevenLabs",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
+      "posted_at": "2026-12-08T14:20:13+00:00"
     },
     {
       "source": "HN",
@@ -69,38 +85,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
       "snippet": "CFRA is looking for a Data Scientist to join our equity research technology team in India. This role sits at the intersection of quantitative finance and data science, applying statistical modeling, machine learning, and financial domain expertise to build tools that power CFRA's",
       "posted_at": "2026-12-06T14:40:06+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Manager / Senior Manager - Advisory Services - Government Pricing",
-      "company": "IntegriChain",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-advisory-services-government-pricing-integrichain-1138651",
-      "snippet": "Company Description IntegriChain is the data and application backbone for market access departments of Life Sciences manufacturers. We deliver the data, the applications, and the business process infrastructure for patient access and therapy commercialization. More than 250 manuf",
-      "posted_at": "2026-12-06T06:40:06+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Staff Accountant",
-      "company": "Juniper Square",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-accountant-juniper-square-1138646",
-      "snippet": "About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund ad",
-      "posted_at": "2026-12-06T05:00:04+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Senior GTM Recruiter, APJ",
-      "company": "ClickHouse",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-gtm-recruiter-apj-clickhouse-1138643",
-      "snippet": "The role You will run full-cycle GTM hiring across APJ from Singapore, with Japan as a primary market. The hiring is technical and customer-facing: Solutions Architects and Sales Engineers, technical post-sales and support, Enterprise and Commercial sales, and the leaders above t",
-      "posted_at": "2026-12-06T04:00:05+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "LATAM - Jr Solutions Developer",
-      "company": "Ruvixx",
-      "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
-      "snippet": "Jr Solutions Developer - Remote (LATAM) Location: Remote (LATAM), with daily overlap with the team's working hours Type: Full-Time Contractor (starts with a 3-month trial period) Pay: $600 USD/month during the 3-month trial period; up to $1,000 USD/month after, based on performan",
-      "posted_at": "2026-12-05T13:00:04+00:00"
     },
     {
       "source": "HN",
