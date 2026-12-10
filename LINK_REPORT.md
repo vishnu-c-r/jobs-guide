@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Wed, 09 Dec 2026 19:46:08 GMT
+**Last run:** Thu, 10 Dec 2026 21:41:34 GMT
 **Total checked:** 233
-**OK:** 190  ·  **Broken:** 9  ·  **Blocked (likely alive):** 27  ·  **Watch:** 7
+**OK:** 193  ·  **Broken:** 9  ·  **Blocked (likely alive):** 23  ·  **Watch:** 8
 
 ## ✗ Broken — needs attention
 
@@ -25,7 +25,6 @@
 | Status | Name | URL |
 |---|---|---|
 | 403 | Startup.jobs — Bengaluru | <https://startup.jobs/locations/bengaluru> |
-| 403 | Internshala | <https://internshala.com/internships/> |
 | 403 | Instahyre | <https://www.instahyre.com/> |
 | 403 | Tessolve | <https://www.tessolve.com/careers/> |
 | 403 | Tonbo Imaging | <https://tonboimaging.com/defense/careers/> |
@@ -37,7 +36,6 @@
 | 429 | Dentsu Creative (Webchutney) | <https://dentsucreative.com/careers> |
 | 403 | Wakefit | <https://wakefit.co/careers> |
 | 429 | Behance Jobs | <https://www.behance.net/joblist> |
-| 403 | Internshala UI/UX BLR | <https://internshala.com/jobs/ui-ux-jobs-in-bangalore/> |
 | 403 | null Bangalore | <https://null.community/chapters/4-bangalore> |
 | 403 | We Work Remotely | <https://weworkremotely.com/> |
 | 403 | Orion Innovation | <https://www.orioninc.com/careers/> |
@@ -49,8 +47,6 @@
 | 403 | TechSparks (YourStory) | <https://yourstory.com/techsparks> |
 | 403 | Smart India Hackathon | <https://www.sih.gov.in/> |
 | 403 | Bain Capability Center | <https://www.bain.com/careers/> |
-| 403 | Internshala — Operations Bangalore | <https://internshala.com/internships/operations-internship-in-bangalore/> |
-| 403 | Internshala — MBA / Marketing Kochi | <https://internshala.com/internships/marketing-internship-in-kochi/> |
 
 ## ! Watch — possibly transient
 
@@ -58,6 +54,7 @@
 |---|---|---|---|
 | NETERR | Analog Devices | <https://www.analog.com/en/about-adi/careers.html> | timeout |
 | NETERR | Cloudphysician | <https://www.cloudphysician.net/careers/> | timeout |
+| NETERR | Fingent | <https://www.fingent.com/careers/career-openings/> | timeout |
 | NETERR | Maker Village (Kalamassery) | <https://makervillage.in/> | timeout |
 | NETERR | Maker Village events (Kochi) | <https://makervillage.in/events.php> | timeout |
 | NETERR | McKinsey Knowledge Centre | <https://www.mckinsey.com/careers/search-jobs> | timeout |
