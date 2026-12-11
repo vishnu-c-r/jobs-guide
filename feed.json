@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T16:25:39.294Z",
+  "generated_at": "2026-12-11T17:42:19.143Z",
   "sources": {
     "hn": 15,
-    "remoteok": 6,
+    "remoteok": 3,
     "inc42": 0
   },
   "items": [
@@ -15,20 +15,20 @@
       "posted_at": "2026-12-10T03:51:07.000Z"
     },
     {
+      "source": "REMOTEOK",
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "snippet": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre s",
+      "posted_at": "2026-12-10T00:00:25+00:00"
+    },
+    {
       "source": "HN",
       "title": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY",
       "company": "TalentGro Global",
       "url": "https://news.ycombinator.com/item?id=50818380",
       "snippet": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are",
       "posted_at": "2026-12-09T04:24:25.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "FX Artist",
-      "company": "Pitch Black Creative",
-      "url": "https://remoteOK.com/remote-jobs/remote-fx-artist-pitch-black-creative-1138773",
-      "snippet": "Company Description We donât just build worlds. We build the teams that build better worlds. From Montreal to Mumbai, London to Los Angeles,Â we unite diverse talent and experienceÂ across 10 global studios, delivering stronger, simpler, smarter VFX for episodic television and",
-      "posted_at": "2026-12-08T16:00:22+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -48,14 +48,6 @@
     },
     {
       "source": "REMOTEOK",
-      "title": "Labor Compliance Specialist - Construction",
-      "company": "AECOM",
-      "url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
-      "snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's truste",
-      "posted_at": "2026-12-08T06:20:07+00:00"
-    },
-    {
-      "source": "REMOTEOK",
       "title": "Partner Account Executive SMB North America Region India",
       "company": "JumpCloud",
       "url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
@@ -69,22 +61,6 @@
       "url": "https://news.ycombinator.com/item?id=50797863",
       "snippet": "ZYAKU LLC | Yerevan, Armenia | ONSITE | Full-time | https:&#x2F;&#x2F;zyaku.com&#x2F;armenia&#x2F;careers ZYAKU LLC is the Armenian company that does the software engineering and R&D for Zyaku, a publishing and messaging platform built to keep working when the network does not: p",
       "posted_at": "2026-12-07T17:27:37.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Sr Counsel",
-      "company": "AECOM",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
-      "snippet": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's truste",
-      "posted_at": "2026-12-07T05:20:04+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Data Scientist, Equity Research",
-      "company": "CFRA Research",
-      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
-      "snippet": "CFRA is looking for a Data Scientist to join our equity research technology team in India. This role sits at the intersection of quantitative finance and data science, applying statistical modeling, machine learning, and financial domain expertise to build tools that power CFRA's",
-      "posted_at": "2026-12-06T14:40:06+00:00"
     },
     {
       "source": "HN",
