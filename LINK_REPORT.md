@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Thu, 10 Dec 2026 21:41:34 GMT
+**Last run:** Fri, 11 Dec 2026 22:42:51 GMT
 **Total checked:** 233
-**OK:** 193  ·  **Broken:** 9  ·  **Blocked (likely alive):** 23  ·  **Watch:** 8
+**OK:** 194  ·  **Broken:** 9  ·  **Blocked (likely alive):** 23  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -54,7 +54,6 @@
 |---|---|---|---|
 | NETERR | Analog Devices | <https://www.analog.com/en/about-adi/careers.html> | timeout |
 | NETERR | Cloudphysician | <https://www.cloudphysician.net/careers/> | timeout |
-| NETERR | Fingent | <https://www.fingent.com/careers/career-openings/> | timeout |
 | NETERR | Maker Village (Kalamassery) | <https://makervillage.in/> | timeout |
 | NETERR | Maker Village events (Kochi) | <https://makervillage.in/events.php> | timeout |
 | NETERR | McKinsey Knowledge Centre | <https://www.mckinsey.com/careers/search-jobs> | timeout |
