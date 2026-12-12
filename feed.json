@@ -1,11 +1,43 @@
 {
-  "generated_at": "2026-12-11T17:42:19.143Z",
+  "generated_at": "2026-12-12T16:34:44.313Z",
   "sources": {
-    "hn": 15,
-    "remoteok": 3,
+    "hn": 16,
+    "remoteok": 6,
     "inc42": 0
   },
   "items": [
+    {
+      "source": "HN",
+      "title": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remote",
+      "company": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-s",
+      "url": "https://news.ycombinator.com/item?id=50865310",
+      "snippet": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, F",
+      "posted_at": "2026-12-12T13:11:27.000Z"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Account Executive, Gig Economy",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-11T03:20:19+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Account Executive, Retail",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-11T03:00:20+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Account Executive, Insurance",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-11T02:40:20+00:00"
+    },
     {
       "source": "HN",
       "title": "Location: New Delhi, India Remote: Yes (US&#x2F;UK&#x2F;EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architect",
