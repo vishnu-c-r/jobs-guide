@@ -1,18 +1,50 @@
 {
-  "generated_at": "2026-12-12T16:34:44.313Z",
+  "generated_at": "2026-12-13T15:36:45.527Z",
   "sources": {
     "hn": 16,
-    "remoteok": 6,
+    "remoteok": 8,
     "inc42": 0
   },
   "items": [
     {
       "source": "HN",
-      "title": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remote",
-      "company": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-s",
-      "url": "https://news.ycombinator.com/item?id=50865310",
-      "snippet": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, F",
-      "posted_at": "2026-12-12T13:11:27.000Z"
+      "title": "Hi Leon, would be open for someone working in a remote setup from India. I have got around 5 years of experience working with UK companies i",
+      "company": "Hi Leon, would be open for someone working in a remote setup from India. I have ",
+      "url": "https://news.ycombinator.com/item?id=50872756",
+      "snippet": "Hi Leon, would be open for someone working in a remote setup from India. I have got around 5 years of experience working with UK companies in remote setup",
+      "posted_at": "2026-12-13T04:10:20.000Z"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Fraud Intelligence Analyst, Healthcare",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-12T04:20:08+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Fraud Intelligence Analyst, AML",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-12T04:00:08+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Fraud Intelligence Analyst, Public Sector",
+      "company": "SentiLink",
+      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
+      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
+      "posted_at": "2026-12-12T03:40:08+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Staff Engineer - Contact Center Call Routing Engineer",
+      "company": "BETSOL",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+      "snippet": "Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering patents, and is recognized with industry awards. BETSOL maintains a net pr",
+      "posted_at": "2026-12-11T19:00:10+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -63,28 +95,12 @@
       "posted_at": "2026-12-09T04:24:25.000Z"
     },
     {
-      "source": "REMOTEOK",
-      "title": "Content Operations - Audiobooks",
-      "company": "ElevenLabs",
-      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
-      "posted_at": "2026-12-08T14:20:13+00:00"
-    },
-    {
       "source": "HN",
       "title": "Mercurius Advisory Services (Maspartner) | Accounting Executive, Sr. Accounting Executive, Asst. Manager (Accounting), Content Writer, Graph",
       "company": "Mercurius Advisory Services (Maspartner)",
       "url": "https://news.ycombinator.com/item?id=50807236",
       "snippet": "Mercurius Advisory Services (Maspartner) | Accounting Executive, Sr. Accounting Executive, Asst. Manager (Accounting), Content Writer, Graphic Designer | New Delhi, India | ONSITE | Full-time We re an outsourced accounting and tax firm serving US small businesses, startups and CP",
       "posted_at": "2026-12-08T12:15:10.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Partner Account Executive SMB North America Region India",
-      "company": "JumpCloud",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-account-executive-smb-north-america-region-india-jumpcloud-1138733",
-      "snippet": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provi",
-      "posted_at": "2026-12-08T00:00:10+00:00"
     },
     {
       "source": "HN",
