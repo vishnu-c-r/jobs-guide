@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-13T15:36:45.527Z",
+  "generated_at": "2026-12-14T16:55:19.247Z",
   "sources": {
     "hn": 16,
-    "remoteok": 8,
-    "inc42": 0
+    "remoteok": 6,
+    "inc42": 3
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "ElevenLabs Opens First India Office In Bengaluru",
+      "company": "",
+      "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/",
+      "snippet": "London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka",
+      "posted_at": "Mon, 14 Dec 2026 13:09:10 +0000"
+    },
+    {
+      "source": "INC42",
+      "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+      "company": "",
+      "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
+      "snippet": "Bengaluru-based deeptech startup Nabhdrishti Aerospace has raised ₹77 Cr (about $8.3 Mn) in a Pre-Series A round led by 35North",
+      "posted_at": "Mon, 14 Dec 2026 08:11:00 +0000"
+    },
+    {
+      "source": "INC42",
+      "title": "Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
+      "company": "",
+      "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
+      "snippet": "Bengaluru-based fitness startup FreeFly has raised $2.2 Mn (about ₹20.3 Cr) in a pre-seed funding round co-led by OTP Ventures",
+      "posted_at": "Mon, 14 Dec 2026 07:21:07 +0000"
+    },
     {
       "source": "HN",
       "title": "Hi Leon, would be open for someone working in a remote setup from India. I have got around 5 years of experience working with UK companies i",
@@ -13,30 +37,6 @@
       "url": "https://news.ycombinator.com/item?id=50872756",
       "snippet": "Hi Leon, would be open for someone working in a remote setup from India. I have got around 5 years of experience working with UK companies in remote setup",
       "posted_at": "2026-12-13T04:10:20.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Fraud Intelligence Analyst, Healthcare",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-12T04:20:08+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Fraud Intelligence Analyst, AML",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-12T04:00:08+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Fraud Intelligence Analyst, Public Sector",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-12T03:40:08+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -93,6 +93,14 @@
       "url": "https://news.ycombinator.com/item?id=50818380",
       "snippet": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are",
       "posted_at": "2026-12-09T04:24:25.000Z"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Content Operations - Audiobooks",
+      "company": "ElevenLabs",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
+      "posted_at": "2026-12-08T14:20:13+00:00"
     },
     {
       "source": "HN",
