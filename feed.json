@@ -1,34 +1,42 @@
 {
-  "generated_at": "2026-12-14T16:55:19.247Z",
+  "generated_at": "2026-12-15T21:15:30.234Z",
   "sources": {
-    "hn": 16,
-    "remoteok": 6,
-    "inc42": 3
+    "hn": 17,
+    "remoteok": 7,
+    "inc42": 1
   },
   "items": [
     {
       "source": "INC42",
-      "title": "ElevenLabs Opens First India Office In Bengaluru",
+      "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
       "company": "",
-      "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/",
-      "snippet": "London-based voice AI major ElevenLabs has opened its first India office in Bengaluru and signed a MoU with the Karnataka",
-      "posted_at": "Mon, 14 Dec 2026 13:09:10 +0000"
+      "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+      "snippet": "Bengaluru-based defence tech startup ASTRM Intelligence Labs has raised $8.3 Mn (around ₹76 Cr) in a funding round led by",
+      "posted_at": "Tue, 15 Dec 2026 09:34:51 +0000"
     },
     {
-      "source": "INC42",
-      "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
-      "company": "",
-      "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
-      "snippet": "Bengaluru-based deeptech startup Nabhdrishti Aerospace has raised ₹77 Cr (about $8.3 Mn) in a Pre-Series A round led by 35North",
-      "posted_at": "Mon, 14 Dec 2026 08:11:00 +0000"
+      "source": "HN",
+      "title": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https:&#x2F;&#x2F;instasupply.ca We r",
+      "company": "InstaSupply",
+      "url": "https://news.ycombinator.com/item?id=50899659",
+      "snippet": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https:&#x2F;&#x2F;instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Lo",
+      "posted_at": "2026-12-15T01:12:46.000Z"
     },
     {
-      "source": "INC42",
-      "title": "Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly",
-      "company": "",
-      "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
-      "snippet": "Bengaluru-based fitness startup FreeFly has raised $2.2 Mn (about ₹20.3 Cr) in a pre-seed funding round co-led by OTP Ventures",
-      "posted_at": "Mon, 14 Dec 2026 07:21:07 +0000"
+      "source": "REMOTEOK",
+      "title": "Manager, Channel Sales - United Kingdom",
+      "company": "JumpCloud",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-channel-sales-united-kingdom-jumpcloud-1138943",
+      "snippet": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provi",
+      "posted_at": "2026-12-14T16:40:24+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "AI Software Engineer",
+      "company": "Ensono",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "snippet": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cr",
+      "posted_at": "2026-12-14T00:20:08+00:00"
     },
     {
       "source": "HN",
@@ -93,14 +101,6 @@
       "url": "https://news.ycombinator.com/item?id=50818380",
       "snippet": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are",
       "posted_at": "2026-12-09T04:24:25.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Content Operations - Audiobooks",
-      "company": "ElevenLabs",
-      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to larg",
-      "posted_at": "2026-12-08T14:20:13+00:00"
     },
     {
       "source": "HN",
