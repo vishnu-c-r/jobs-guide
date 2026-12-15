@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Sun, 13 Dec 2026 20:40:45 GMT
+**Last run:** Tue, 15 Dec 2026 00:00:04 GMT
 **Total checked:** 233
-**OK:** 193  ·  **Broken:** 8  ·  **Blocked (likely alive):** 24  ·  **Watch:** 8
+**OK:** 192  ·  **Broken:** 9  ·  **Blocked (likely alive):** 25  ·  **Watch:** 7
 
 ## ✗ Broken — needs attention
 
@@ -16,6 +16,7 @@
 | 404 | McCann India | <https://www.mccann.com/careers/> | gone |
 | 404 | Infopark Jobs | <https://infopark.in/companies/job-search> | gone |
 | NETERR | Nexus Venture Partners | <https://jobs.nexusvp.com/> | CERT_HAS_EXPIRED |
+| NETERR | Nous Infosystems | <https://www.nousinfosystems.com/careers/job-openings> | CERT_HAS_EXPIRED |
 
 ## ⊘ Blocked by WAF / bot-protection
 
@@ -37,6 +38,7 @@
 | 429 | Behance Jobs | <https://www.behance.net/joblist> |
 | 403 | null Bangalore | <https://null.community/chapters/4-bangalore> |
 | 403 | We Work Remotely | <https://weworkremotely.com/> |
+| 429 | Sascan Meditech | <https://www.linkedin.com/jobs/search/?keywords=Sascan%20Meditech&location=Kerala%2C%20India> |
 | 403 | Orion Innovation | <https://www.orioninc.com/careers/> |
 | 403 | Cognizant Kochi | <https://careers.cognizant.com/> |
 | 403 | TCS Kochi | <https://www.tcs.com/careers> |
@@ -54,7 +56,6 @@
 |---|---|---|---|
 | NETERR | Analog Devices | <https://www.analog.com/en/about-adi/careers.html> | timeout |
 | NETERR | Cloudphysician | <https://www.cloudphysician.net/careers/> | timeout |
-| NETERR | Nous Infosystems | <https://www.nousinfosystems.com/careers/job-openings> | timeout |
 | NETERR | Maker Village (Kalamassery) | <https://makervillage.in/> | timeout |
 | NETERR | Maker Village events (Kochi) | <https://makervillage.in/events.php> | timeout |
 | NETERR | McKinsey Knowledge Centre | <https://www.mckinsey.com/careers/search-jobs> | timeout |
