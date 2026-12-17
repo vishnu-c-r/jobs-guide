@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-16T13:12:49.746Z",
+  "generated_at": "2026-12-17T08:05:47.747Z",
   "sources": {
     "hn": 17,
     "remoteok": 11,
-    "inc42": 2
+    "inc42": 4
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
+      "company": "",
+      "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/",
+      "snippet": "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru. Rapido’s Ownly is",
+      "posted_at": "Wed, 16 Dec 2026 14:05:50 +0000"
+    },
+    {
+      "source": "INC42",
+      "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+      "company": "",
+      "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
+      "snippet": "Bengaluru-based spacetech startup VyomIC has raised $11.5 Mn (about ₹106.5 Cr) in a funding round led by Zerodha’s Rainmatter. Existing",
+      "posted_at": "Wed, 16 Dec 2026 12:57:21 +0000"
+    },
     {
       "source": "INC42",
       "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
@@ -21,6 +37,14 @@
       "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
       "snippet": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by",
       "posted_at": "Wed, 16 Dec 2026 07:54:04 +0000"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Panel Content Manager",
+      "company": "M3USA",
+      "url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+      "snippet": "Company Description About M3: Â A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its",
+      "posted_at": "2026-12-15T15:20:07+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -125,14 +149,6 @@
       "url": "https://news.ycombinator.com/item?id=50833268",
       "snippet": "Location: New Delhi, India Remote: Yes (US&#x2F;UK&#x2F;EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift&#x2F;Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite&#x2F;Drizzle), EAS&#x2F;Fastlane",
       "posted_at": "2026-12-10T03:51:07.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Technical Support Engineer Contract",
-      "company": "CertifyOS",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-      "snippet": "About CertifyOS CertifyOS is building the data infrastructure that powers modern healthcare. Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre s",
-      "posted_at": "2026-12-10T00:00:25+00:00"
     },
     {
       "source": "HN",
