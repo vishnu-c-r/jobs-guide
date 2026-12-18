@@ -1,42 +1,34 @@
 {
-  "generated_at": "2026-12-17T08:05:47.747Z",
+  "generated_at": "2026-12-18T07:48:33.413Z",
   "sources": {
     "hn": 17,
-    "remoteok": 11,
-    "inc42": 4
+    "remoteok": 9,
+    "inc42": 2
   },
   "items": [
     {
       "source": "INC42",
-      "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
+      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
       "company": "",
-      "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/",
-      "snippet": "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru. Rapido’s Ownly is",
-      "posted_at": "Wed, 16 Dec 2026 14:05:50 +0000"
+      "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+      "snippet": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann",
+      "posted_at": "Fri, 18 Dec 2026 04:59:43 +0000"
     },
     {
       "source": "INC42",
-      "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+      "title": "Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture",
       "company": "",
-      "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
-      "snippet": "Bengaluru-based spacetech startup VyomIC has raised $11.5 Mn (about ₹106.5 Cr) in a funding round led by Zerodha’s Rainmatter. Existing",
-      "posted_at": "Wed, 16 Dec 2026 12:57:21 +0000"
+      "url": "https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/",
+      "snippet": "Bengaluru-based Kapiva’s cofounder Shantanu is set to step down from his role at the Ayurveda-focused wellness startup to pursue a",
+      "posted_at": "Thu, 17 Dec 2026 13:38:49 +0000"
     },
     {
-      "source": "INC42",
-      "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
-      "company": "",
-      "url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
-      "snippet": "Bengaluru-based medtech distributor GenWorks Health has raised ₹65 Cr ($7.1 Mn) in a fresh equity funding round led by existing",
-      "posted_at": "Wed, 16 Dec 2026 10:46:34 +0000"
-    },
-    {
-      "source": "INC42",
-      "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
-      "company": "",
-      "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
-      "snippet": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by",
-      "posted_at": "Wed, 16 Dec 2026 07:54:04 +0000"
+      "source": "REMOTEOK",
+      "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+      "company": "Saviynt",
+      "url": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+      "snippet": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Buil",
+      "posted_at": "2026-12-17T00:00:12+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -117,30 +109,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
       "snippet": "Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering patents, and is recognized with industry awards. BETSOL maintains a net pr",
       "posted_at": "2026-12-11T19:00:10+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Account Executive, Gig Economy",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-11T03:20:19+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Account Executive, Retail",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-11T03:00:20+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Account Executive, Insurance",
-      "company": "SentiLink",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-insurance-sentilink-1138865",
-      "snippet": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep d",
-      "posted_at": "2026-12-11T02:40:20+00:00"
     },
     {
       "source": "HN",
