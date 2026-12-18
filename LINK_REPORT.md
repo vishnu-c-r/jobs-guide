@@ -1,6 +1,6 @@
 # Link Health Report
 
-**Last run:** Thu, 17 Dec 2026 12:08:49 GMT
+**Last run:** Fri, 18 Dec 2026 11:49:24 GMT
 **Total checked:** 233
 **OK:** 192  ·  **Broken:** 9  ·  **Blocked (likely alive):** 24  ·  **Watch:** 8
 
@@ -54,8 +54,8 @@
 | Status | Name | URL | Error / Final URL |
 |---|---|---|---|
 | NETERR | Analog Devices | <https://www.analog.com/en/about-adi/careers.html> | timeout |
+| NETERR | AMD India | <https://careers.amd.com/> | timeout |
 | NETERR | Cloudphysician | <https://www.cloudphysician.net/careers/> | timeout |
-| NETERR | Ticket Design | <https://ticketdesign.com/> | timeout |
 | NETERR | Maker Village (Kalamassery) | <https://makervillage.in/> | timeout |
 | NETERR | Maker Village events (Kochi) | <https://makervillage.in/events.php> | timeout |
 | NETERR | McKinsey Knowledge Centre | <https://www.mckinsey.com/careers/search-jobs> | timeout |
