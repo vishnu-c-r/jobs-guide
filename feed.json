@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-18T07:48:33.413Z",
+  "generated_at": "2026-12-19T07:29:57.819Z",
   "sources": {
-    "hn": 17,
-    "remoteok": 9,
-    "inc42": 2
+    "hn": 18,
+    "remoteok": 7,
+    "inc42": 3
   },
   "items": [
+    {
+      "source": "HN",
+      "title": "can i apply for this possition as i am from india remotaly available immediate joiner here is similer budget project i have vibecoded. https",
+      "company": "can i apply for this possition as i am from india remotaly available immediate j",
+      "url": "https://news.ycombinator.com/item?id=50962299",
+      "snippet": "can i apply for this possition as i am from india remotaly available immediate joiner here is similer budget project i have vibecoded. https:&#x2F;&#x2F;github.com&#x2F;zgetro&#x2F;personal-finance-manager .",
+      "posted_at": "2026-12-19T06:45:15.000Z"
+    },
+    {
+      "source": "INC42",
+      "title": "Truecaller To Acquire AI Calling Startup TaskGenie",
+      "company": "",
+      "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
+      "snippet": "Truecaller is set to completely acquire Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin. The Stockholm-based caller identification company",
+      "posted_at": "Fri, 18 Dec 2026 09:32:55 +0000"
+    },
+    {
+      "source": "INC42",
+      "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
+      "company": "",
+      "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/",
+      "snippet": "VC firm Playbook Partners is investing over ₹100 Cr in Times Cricket LLP, the investment vehicle through which the Times",
+      "posted_at": "Fri, 18 Dec 2026 08:08:49 +0000"
+    },
     {
       "source": "INC42",
       "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
@@ -13,14 +37,6 @@
       "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
       "snippet": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann",
       "posted_at": "Fri, 18 Dec 2026 04:59:43 +0000"
-    },
-    {
-      "source": "INC42",
-      "title": "Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture",
-      "company": "",
-      "url": "https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/",
-      "snippet": "Bengaluru-based Kapiva’s cofounder Shantanu is set to step down from his role at the Ayurveda-focused wellness startup to pursue a",
-      "posted_at": "Thu, 17 Dec 2026 13:38:49 +0000"
     },
     {
       "source": "REMOTEOK",
@@ -87,28 +103,12 @@
       "posted_at": "2026-12-14T16:40:24+00:00"
     },
     {
-      "source": "REMOTEOK",
-      "title": "AI Software Engineer",
-      "company": "Ensono",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "snippet": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cr",
-      "posted_at": "2026-12-14T00:20:08+00:00"
-    },
-    {
       "source": "HN",
       "title": "Hi Leon, would be open for someone working in a remote setup from India. I have got around 5 years of experience working with UK companies i",
       "company": "Hi Leon, would be open for someone working in a remote setup from India. I have ",
       "url": "https://news.ycombinator.com/item?id=50872756",
       "snippet": "Hi Leon, would be open for someone working in a remote setup from India. I have got around 5 years of experience working with UK companies in remote setup",
       "posted_at": "2026-12-13T04:10:20.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Staff Engineer - Contact Center Call Routing Engineer",
-      "company": "BETSOL",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
-      "snippet": "Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering patents, and is recognized with industry awards. BETSOL maintains a net pr",
-      "posted_at": "2026-12-11T19:00:10+00:00"
     },
     {
       "source": "HN",
