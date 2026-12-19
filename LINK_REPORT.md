@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Fri, 18 Dec 2026 11:49:24 GMT
+**Last run:** Sat, 19 Dec 2026 11:16:54 GMT
 **Total checked:** 233
-**OK:** 192  ·  **Broken:** 9  ·  **Blocked (likely alive):** 24  ·  **Watch:** 8
+**OK:** 193  ·  **Broken:** 9  ·  **Blocked (likely alive):** 23  ·  **Watch:** 8
 
 ## ✗ Broken — needs attention
 
@@ -38,7 +38,6 @@
 | 429 | Behance Jobs | <https://www.behance.net/joblist> |
 | 403 | null Bangalore | <https://null.community/chapters/4-bangalore> |
 | 403 | We Work Remotely | <https://weworkremotely.com/> |
-| 429 | Sascan Meditech | <https://www.linkedin.com/jobs/search/?keywords=Sascan%20Meditech&location=Kerala%2C%20India> |
 | 403 | Orion Innovation | <https://www.orioninc.com/careers/> |
 | 403 | Cognizant Kochi | <https://careers.cognizant.com/> |
 | 403 | TCS Kochi | <https://www.tcs.com/careers> |
