@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T07:29:57.819Z",
+  "generated_at": "2026-12-20T07:39:27.133Z",
   "sources": {
     "hn": 18,
-    "remoteok": 7,
-    "inc42": 3
+    "remoteok": 6,
+    "inc42": 0
   },
   "items": [
     {
@@ -15,28 +15,20 @@
       "posted_at": "2026-12-19T06:45:15.000Z"
     },
     {
-      "source": "INC42",
-      "title": "Truecaller To Acquire AI Calling Startup TaskGenie",
-      "company": "",
-      "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
-      "snippet": "Truecaller is set to completely acquire Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin. The Stockholm-based caller identification company",
-      "posted_at": "Fri, 18 Dec 2026 09:32:55 +0000"
+      "source": "REMOTEOK",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "company": "Motorola Solutions",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "snippet": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places.",
+      "posted_at": "2026-12-18T13:40:09+00:00"
     },
     {
-      "source": "INC42",
-      "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
-      "company": "",
-      "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/",
-      "snippet": "VC firm Playbook Partners is investing over ₹100 Cr in Times Cricket LLP, the investment vehicle through which the Times",
-      "posted_at": "Fri, 18 Dec 2026 08:08:49 +0000"
-    },
-    {
-      "source": "INC42",
-      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-      "company": "",
-      "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-      "snippet": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann",
-      "posted_at": "Fri, 18 Dec 2026 04:59:43 +0000"
+      "source": "REMOTEOK",
+      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+      "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggar",
+      "posted_at": "2026-12-18T13:00:08+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -71,36 +63,12 @@
       "posted_at": "2026-12-15T09:40:22+00:00"
     },
     {
-      "source": "REMOTEOK",
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-      "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggar",
-      "posted_at": "2026-12-15T08:00:22+00:00"
-    },
-    {
       "source": "HN",
-      "title": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https:&#x2F;&#x2F;instasupply.ca We r",
+      "title": "InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | Full-time | ₹12–18 LPA | https:&#x2F;&#x2F;instasupply.ca We ",
       "company": "InstaSupply",
       "url": "https://news.ycombinator.com/item?id=50899659",
-      "snippet": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https:&#x2F;&#x2F;instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Lo",
+      "snippet": "InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | Full-time | ₹12–18 LPA | https:&#x2F;&#x2F;instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. L",
       "posted_at": "2026-12-15T01:12:46.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Splunk SOAR Engineer II",
-      "company": "UV Cyber",
-      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-      "snippet": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-",
-      "posted_at": "2026-12-15T00:20:23+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Manager, Channel Sales - United Kingdom",
-      "company": "JumpCloud",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-channel-sales-united-kingdom-jumpcloud-1138943",
-      "snippet": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provi",
-      "posted_at": "2026-12-14T16:40:24+00:00"
     },
     {
       "source": "HN",
