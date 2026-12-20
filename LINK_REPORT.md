@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Sat, 19 Dec 2026 11:16:54 GMT
+**Last run:** Sun, 20 Dec 2026 11:26:22 GMT
 **Total checked:** 233
-**OK:** 193  ·  **Broken:** 9  ·  **Blocked (likely alive):** 23  ·  **Watch:** 8
+**OK:** 192  ·  **Broken:** 9  ·  **Blocked (likely alive):** 24  ·  **Watch:** 8
 
 ## ✗ Broken — needs attention
 
@@ -34,6 +34,7 @@
 | 403 | Ather Energy | <https://www.atherenergy.com/careers> |
 | 403 | C-CAMP @ NCBS | <https://www.ccamp.res.in/careers> |
 | 429 | Dentsu Creative (Webchutney) | <https://dentsucreative.com/careers> |
+| 429 | Qoruz | <https://www.linkedin.com/jobs/search/?keywords=Qoruz&location=Bengaluru%2C%20Karnataka%2C%20India> |
 | 403 | Wakefit | <https://wakefit.co/careers> |
 | 429 | Behance Jobs | <https://www.behance.net/joblist> |
 | 403 | null Bangalore | <https://null.community/chapters/4-bangalore> |
