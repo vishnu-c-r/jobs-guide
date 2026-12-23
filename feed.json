@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-22T08:31:11.111Z",
+  "generated_at": "2026-12-23T08:23:11.769Z",
   "sources": {
     "hn": 18,
-    "remoteok": 5,
+    "remoteok": 7,
     "inc42": 0
   },
   "items": [
+    {
+      "source": "REMOTEOK",
+      "title": "Business Finance Manager",
+      "company": "Lyzr Inc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+      "snippet": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grad",
+      "posted_at": "2026-12-22T08:00:40+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+      "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
+      "posted_at": "2026-12-22T01:20:07+00:00"
+    },
     {
       "source": "REMOTEOK",
       "title": "Sr. Machine Learning Scientist (R14403)",
