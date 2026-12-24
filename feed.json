@@ -1,11 +1,51 @@
 {
-  "generated_at": "2026-12-23T08:23:11.769Z",
+  "generated_at": "2026-12-24T08:21:43.806Z",
   "sources": {
-    "hn": 18,
-    "remoteok": 7,
-    "inc42": 0
+    "hn": 17,
+    "remoteok": 9,
+    "inc42": 1
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
+      "company": "",
+      "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+      "snippet": "Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations.",
+      "posted_at": "Wed, 23 Dec 2026 14:43:54 +0000"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-12-23T04:00:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Principal Software Engineer Cloud Networking",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-12-23T03:40:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "posted_at": "2026-12-23T02:40:22+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "company": "Broadcom",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+      "snippet": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
+      "posted_at": "2026-12-22T23:20:21+00:00"
+    },
     {
       "source": "REMOTEOK",
       "title": "Business Finance Manager",
@@ -47,28 +87,12 @@
       "posted_at": "2026-12-20T14:20:08+00:00"
     },
     {
-      "source": "REMOTEOK",
-      "title": "People & Organisation Development (POD)  Lead",
-      "company": "Unisys",
-      "url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
-      "snippet": "What success looks like in this role: Unisys is a global technology solutions company that powers breakthroughs for the worldâs leading organizations. We specialize in delivering secure, cutting-edge digital platforms, cloud and infrastructure services, enterprise computing, an",
-      "posted_at": "2026-12-19T12:20:08+00:00"
-    },
-    {
       "source": "HN",
       "title": "can i apply for this possition as i am from india remotaly available immediate joiner here is similer budget project i have vibecoded. https",
       "company": "can i apply for this possition as i am from india remotaly available immediate j",
       "url": "https://news.ycombinator.com/item?id=50962299",
       "snippet": "can i apply for this possition as i am from india remotaly available immediate joiner here is similer budget project i have vibecoded. https:&#x2F;&#x2F;github.com&#x2F;zgetro&#x2F;personal-finance-manager .",
       "posted_at": "2026-12-19T06:45:15.000Z"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-      "company": "Motorola Solutions",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-      "snippet": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places.",
-      "posted_at": "2026-12-18T13:40:09+00:00"
     },
     {
       "source": "HN",
@@ -93,14 +117,6 @@
       "url": "https://news.ycombinator.com/item?id=50833268",
       "snippet": "Location: New Delhi, India Remote: Yes (US&#x2F;UK&#x2F;EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift&#x2F;Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite&#x2F;Drizzle), EAS&#x2F;Fastlane",
       "posted_at": "2026-12-10T03:51:07.000Z"
-    },
-    {
-      "source": "HN",
-      "title": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY",
-      "company": "TalentGro Global",
-      "url": "https://news.ycombinator.com/item?id=50818380",
-      "snippet": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are",
-      "posted_at": "2026-12-09T04:24:25.000Z"
     },
     {
       "source": "HN",
