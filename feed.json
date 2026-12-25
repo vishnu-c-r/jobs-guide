@@ -1,18 +1,66 @@
 {
-  "generated_at": "2026-12-24T08:21:43.806Z",
+  "generated_at": "2026-12-25T08:38:39.065Z",
   "sources": {
     "hn": 17,
-    "remoteok": 9,
-    "inc42": 1
+    "remoteok": 13,
+    "inc42": 0
   },
   "items": [
     {
-      "source": "INC42",
-      "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
-      "company": "",
-      "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
-      "snippet": "Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations.",
-      "posted_at": "Wed, 23 Dec 2026 14:43:54 +0000"
+      "source": "REMOTEOK",
+      "title": "AI/ML Engineer",
+      "company": "Solvative",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "snippet": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal",
+      "posted_at": "2026-12-24T08:20:20+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Order Operations Analyst",
+      "company": "Juniper Square",
+      "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "snippet": "About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. Weâre the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund ad",
+      "posted_at": "2026-12-24T04:20:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Customer Reliability Engineer",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-12-24T04:00:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Senior Customer Reliability Engineer",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-12-24T03:20:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Resident Network Engineer",
+      "company": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
+      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
+      "posted_at": "2026-12-24T03:00:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Associate Technical Program Manager",
+      "company": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
+      "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggar",
+      "posted_at": "2026-12-23T19:40:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Senior People Operations Specialist",
+      "company": "Model N",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "snippet": "Build What Matters at Model N Â At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seei",
+      "posted_at": "2026-12-23T18:20:20+00:00"
     },
     {
       "source": "REMOTEOK",
@@ -61,30 +109,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
       "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and m",
       "posted_at": "2026-12-22T01:20:07+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Sr. Machine Learning Scientist (R14403)",
-      "company": "Oportun",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
-      "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
-      "posted_at": "2026-12-21T00:20:07+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Recruiter",
-      "company": "BrowserStack",
-      "url": "https://remoteOK.com/remote-jobs/remote-recruiter-browserstack-1139338",
-      "snippet": "Who are we and what do we do? BrowserStack is the world's leading software testing platform powering over two million tests every day across 22 global data centers. BrowserStack's products help developers build bug-free software for the 5 billion internet users accessing websites",
-      "posted_at": "2026-12-20T14:40:08+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Customer Engineering Manager",
-      "company": "BrowserStack",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
-      "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggar",
-      "posted_at": "2026-12-20T14:20:08+00:00"
     },
     {
       "source": "HN",
