@@ -1,8 +1,8 @@
 # Link Health Report
 
-**Last run:** Fri, 25 Dec 2026 12:53:13 GMT
+**Last run:** Sat, 26 Dec 2026 12:11:24 GMT
 **Total checked:** 233
-**OK:** 191  ·  **Broken:** 9  ·  **Blocked (likely alive):** 25  ·  **Watch:** 8
+**OK:** 193  ·  **Broken:** 9  ·  **Blocked (likely alive):** 23  ·  **Watch:** 8
 
 ## ✗ Broken — needs attention
 
@@ -25,21 +25,19 @@
 | Status | Name | URL |
 |---|---|---|
 | 403 | Startup.jobs — Bengaluru | <https://startup.jobs/locations/bengaluru> |
-| 429 | LinkedIn Jobs — Bangalore | <https://www.linkedin.com/jobs/search/?location=Bengaluru> |
 | 403 | Instahyre | <https://www.instahyre.com/> |
 | 403 | Tessolve | <https://www.tessolve.com/careers/> |
 | 403 | Tonbo Imaging | <https://tonboimaging.com/defense/careers/> |
 | 403 | Microchip Technology | <https://www.microchip.com/en-us/about/careers> |
 | 403 | Cadence Design Systems | <https://www.cadence.com/en_US/home/company/careers.html> |
-| 429 | Ati Motors | <https://www.linkedin.com/jobs/search/?keywords=Ati%20Motors&location=Bengaluru%2C%20Karnataka%2C%20India> |
 | 403 | Ather Energy | <https://www.atherenergy.com/careers> |
 | 403 | C-CAMP @ NCBS | <https://www.ccamp.res.in/careers> |
+| 403 | Tredence | <https://www.tredence.com/careers/> |
 | 429 | Dentsu Creative (Webchutney) | <https://dentsucreative.com/careers> |
 | 403 | Wakefit | <https://wakefit.co/careers> |
 | 429 | Behance Jobs | <https://www.behance.net/joblist> |
 | 403 | null Bangalore | <https://null.community/chapters/4-bangalore> |
 | 403 | We Work Remotely | <https://weworkremotely.com/> |
-| 429 | Sascan Meditech | <https://www.linkedin.com/jobs/search/?keywords=Sascan%20Meditech&location=Kerala%2C%20India> |
 | 403 | Orion Innovation | <https://www.orioninc.com/careers/> |
 | 403 | Cognizant Kochi | <https://careers.cognizant.com/> |
 | 403 | TCS Kochi | <https://www.tcs.com/careers> |
