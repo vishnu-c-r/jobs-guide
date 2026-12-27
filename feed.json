@@ -1,11 +1,43 @@
 {
-  "generated_at": "2026-12-26T08:13:30.263Z",
+  "generated_at": "2026-12-27T08:17:02.163Z",
   "sources": {
-    "hn": 17,
-    "remoteok": 13,
-    "inc42": 0
+    "hn": 18,
+    "remoteok": 15,
+    "inc42": 1
   },
   "items": [
+    {
+      "source": "HN",
+      "title": "Do you ever consider India-based contractors for future projects?",
+      "company": "Do you ever consider India-based contractors for future projects?",
+      "url": "https://news.ycombinator.com/item?id=51062622",
+      "snippet": "Do you ever consider India-based contractors for future projects?",
+      "posted_at": "2026-12-26T16:04:09.000Z"
+    },
+    {
+      "source": "INC42",
+      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+      "company": "",
+      "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+      "snippet": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam",
+      "posted_at": "Sat, 26 Dec 2026 08:09:38 +0000"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+      "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
+      "posted_at": "2026-12-26T00:00:21+00:00"
+    },
+    {
+      "source": "REMOTEOK",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "snippet": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely arou",
+      "posted_at": "2026-12-26T00:00:04+00:00"
+    },
     {
       "source": "REMOTEOK",
       "title": "AI/ML Engineer",
