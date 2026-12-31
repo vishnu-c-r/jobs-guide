@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-30T09:00:28.710Z",
+  "generated_at": "2026-12-31T08:59:00.995Z",
   "sources": {
     "hn": 18,
-    "remoteok": 14,
+    "remoteok": 13,
     "inc42": 2
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+      "company": "",
+      "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+      "snippet": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the",
+      "posted_at": "Thu, 31 Dec 2026 02:30:48 +0000"
+    },
     {
       "source": "INC42",
       "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
@@ -13,14 +21,6 @@
       "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
       "snippet": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to",
       "posted_at": "Wed, 30 Dec 2026 04:48:25 +0000"
-    },
-    {
-      "source": "INC42",
-      "title": "Chiratae-Backed Minus Zero Winds Down After Five Years",
-      "company": "",
-      "url": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
-      "snippet": "Bengaluru-based autonomous driving startup Minus Zero is winding down operations after five years, with cofounder and CEO Gagandeep Reehal saying",
-      "posted_at": "Tue, 29 Dec 2026 11:52:22 +0000"
     },
     {
       "source": "HN",
@@ -133,14 +133,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
       "snippet": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
       "posted_at": "2026-12-22T23:20:21+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Business Finance Manager",
-      "company": "Lyzr Inc.",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
-      "snippet": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grad",
-      "posted_at": "2026-12-22T08:00:40+00:00"
     },
     {
       "source": "HN",
