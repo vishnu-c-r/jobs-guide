@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-31T08:59:00.995Z",
+  "generated_at": "2027-01-01T09:22:08.015Z",
   "sources": {
     "hn": 18,
-    "remoteok": 13,
+    "remoteok": 12,
     "inc42": 2
   },
   "items": [
+    {
+      "source": "INC42",
+      "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
+      "company": "",
+      "url": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+      "snippet": "Bengaluru-based market analytics startup Tradomate has raised $2.5 Mn (about ₹23.4 Cr) in a funding round led by Roots Ventures,",
+      "posted_at": "Thu, 31 Dec 2026 10:29:38 +0000"
+    },
     {
       "source": "INC42",
       "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
@@ -15,12 +23,12 @@
       "posted_at": "Thu, 31 Dec 2026 02:30:48 +0000"
     },
     {
-      "source": "INC42",
-      "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
-      "company": "",
-      "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
-      "snippet": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to",
-      "posted_at": "Wed, 30 Dec 2026 04:48:25 +0000"
+      "source": "REMOTEOK",
+      "title": "Senior Account Executive - Inbound Sales",
+      "company": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+      "snippet": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggar",
+      "posted_at": "2026-12-30T15:00:05+00:00"
     },
     {
       "source": "HN",
@@ -117,22 +125,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
       "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
       "posted_at": "2026-12-23T03:40:21+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Senior Staff Software Engineer (R14418)",
-      "company": "Oportun",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-      "snippet": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.",
-      "posted_at": "2026-12-23T02:40:22+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
-      "company": "Broadcom",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-      "snippet": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY RESPONSIBILITIES Talent Retenti",
-      "posted_at": "2026-12-22T23:20:21+00:00"
     },
     {
       "source": "HN",
