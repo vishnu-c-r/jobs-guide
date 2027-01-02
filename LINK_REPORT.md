@@ -1,6 +1,6 @@
 # Link Health Report
 
-**Last run:** Fri, 01 Jan 2027 14:15:21 GMT
+**Last run:** Sat, 02 Jan 2027 12:51:33 GMT
 **Total checked:** 233
 **OK:** 186  ·  **Broken:** 9  ·  **Blocked (likely alive):** 28  ·  **Watch:** 10
 
