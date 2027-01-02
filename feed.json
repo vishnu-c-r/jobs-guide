@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T09:22:08.015Z",
+  "generated_at": "2027-01-02T08:49:39.587Z",
   "sources": {
     "hn": 18,
-    "remoteok": 12,
+    "remoteok": 10,
     "inc42": 2
   },
   "items": [
@@ -109,22 +109,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
       "snippet": "Build What Matters at Model N Â At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seei",
       "posted_at": "2026-12-23T18:20:20+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Senior Forward Deployed Engineer",
-      "company": "Vultr",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
-      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
-      "posted_at": "2026-12-23T04:00:21+00:00"
-    },
-    {
-      "source": "REMOTEOK",
-      "title": "Principal Software Engineer Cloud Networking",
-      "company": "Vultr",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-      "snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active custo",
-      "posted_at": "2026-12-23T03:40:21+00:00"
     },
     {
       "source": "HN",
